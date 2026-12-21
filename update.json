@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-read-releases/releases/download/v1.1.2/DC-Read-1.1.2.apk",
-  "sha256": "3ab5f8847d9c923e319da710e37e8c18e57c3a5f50627f51a958d905830180a5",
-  "notes": "DC Read 1.1.2 - Adds a Google Gemini preset to AI Catch-Up Recap (gemini-2.5-flash via Google's OpenAI-compatible endpoint, free tier key from aistudio.google.com/apikey). With 7 presets, the Custom preset now spans the full width of the last row."
+  "versionCode": 6,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-read-releases/releases/download/v1.1.3/DC-Read-1.1.3.apk",
+  "sha256": "608b993691ec63ab0e4c0282e4e7acbae0c0dee4c8fe198bfae575540ffc81d0",
+  "notes": "DC Read 1.1.3 - Recap, Notes, Dictionary and Stats now match the reader page colour with warm terracotta accents. Inline italic and bold render properly, and the recap footer is no longer clipped. All emoji icons replaced with clean vector icons. Opening a book pops up the Catch-Up Recap, reusing a recap saved today or for the same page without another AI call; a Refresh icon forces a new one. Redesigned home screen widget with the book cover and one Continue Reading button. New warm terracotta app icon with the Digital Cookie badge."
 }

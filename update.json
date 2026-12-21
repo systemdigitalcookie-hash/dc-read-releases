@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-read-releases/releases/download/v1.1.1/DC-Read-1.1.1.apk",
-  "sha256": "d7bde199c0c17605577f7d254b611d20c79f04ec401bac51e69cccb31def2c82",
-  "notes": "DC Read 1.1.1 - Groq Free now defaults to llama-3.3-70b-versatile. Test Connection uses more tokens and accepts reasoning-model replies, so reasoning models no longer fail with an empty response. Full recaps from reasoning models that run out of tokens now show a clear hint."
+  "versionCode": 5,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-read-releases/releases/download/v1.1.2/DC-Read-1.1.2.apk",
+  "sha256": "3ab5f8847d9c923e319da710e37e8c18e57c3a5f50627f51a958d905830180a5",
+  "notes": "DC Read 1.1.2 - Adds a Google Gemini preset to AI Catch-Up Recap (gemini-2.5-flash via Google's OpenAI-compatible endpoint, free tier key from aistudio.google.com/apikey). With 7 presets, the Custom preset now spans the full width of the last row."
 }

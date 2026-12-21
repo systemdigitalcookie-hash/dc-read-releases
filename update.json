@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-read-releases/releases/download/v1.1.0/DC-Read-1.1.0.apk",
+  "sha256": "932bc31a332533341f604e37272ecaf47eacd804f7cc1eb38a079e8f9a53dac0",
+  "notes": "DC Read 1.1.0 — Spoiler-free AI Catch-Up Recap with OpenAI-compatible provider presets (xAI Grok default with grok-4.20-0309-non-reasoning, OpenRouter Free, Groq Free, DeepSeek, Cloudflare Workers AI, Custom), book notes, background pre-generation on close/chapter break, and persistent gap dismissal. Reading Stats Dashboard with today's pages & minutes, current/longest streaks, 14-week violet-indigo heat map, and books in progress. Home Screen Widget with Light/Dark support and bottom Continue Reading & AI Recap deep-link buttons."
+}

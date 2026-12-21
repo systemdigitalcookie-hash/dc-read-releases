@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-read-releases/releases/download/v1.1.3/DC-Read-1.1.3.apk",
-  "sha256": "608b993691ec63ab0e4c0282e4e7acbae0c0dee4c8fe198bfae575540ffc81d0",
-  "notes": "DC Read 1.1.3 - Recap, Notes, Dictionary and Stats now match the reader page colour with warm terracotta accents. Inline italic and bold render properly, and the recap footer is no longer clipped. All emoji icons replaced with clean vector icons. Opening a book pops up the Catch-Up Recap, reusing a recap saved today or for the same page without another AI call; a Refresh icon forces a new one. Redesigned home screen widget with the book cover and one Continue Reading button. New warm terracotta app icon with the Digital Cookie badge."
+  "versionCode": 7,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-read-releases/releases/download/v1.1.4/DC-Read-1.1.4.apk",
+  "sha256": "66b4a849a8cfc9e91e25d94fcc00b5a717d1cb9af55f5372e7630210d949ab0e",
+  "notes": "DC Read 1.1.4: launcher icon now uses the DC Hub / DC Keyboard square-tile template (white rounded-square tile, bitten cookie, terracotta badge with a white open book) on the warm terracotta gradient."
 }
